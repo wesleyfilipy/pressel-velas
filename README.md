@@ -1,13 +1,13 @@
 # Pré-venda — Curso de Desenvolvimento de Aplicativos
 
-Página estática de pré-venda (presell) em português do Brasil que apresenta uma formação
-prática em desenvolvimento de aplicativos e direciona o visitante para a página oficial do curso:
+Pré-venda mínima em formato de quiz (primeira pergunta). Ao escolher uma opção ou clicar em
+"Continuar", o visitante vai para a página oficial do curso (com os parâmetros de campanha da URL):
 https://www.wfmarketingsoftware.site/
 
 ## Arquivos
 
-- `index.html` — página principal
-- `site.css` — estilos (preto, branco e dourado; botão verde de conversão)
+- `index.html` — página principal (quiz de uma pergunta, estilos embutidos)
+- `site.css` — estilos das páginas legais
 - `privacidade.html`, `termos.html`, `sobre-nos.html`, `contato.html` — páginas legais
 - `privacidad.html`, `terminos.html`, `sobre-nosotros.html`, `contacto.html` — endereços antigos,
   mantidos apenas para redirecionar às novas páginas
