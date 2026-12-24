@@ -1,85 +1,258 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Velas y Ambientación Interior</title>
+  <title>Curso de Desenvolvimento de Aplicativos | Legião Elite Empreendedora</title>
   <meta
     name="description"
-    content="Velas, modelos decorativos y ambientación de interiores. Colección online con acceso disponible."
+    content="Formação prática para criar aplicativos do zero para Android e iOS, publicar na Google Play e na App Store, criar jogos e sistemas SaaS com ferramentas de inteligência artificial e aprender a divulgar seus projetos."
   />
+  <meta name="theme-color" content="#0a0a0a" />
   <link rel="stylesheet" href="site.css" />
 </head>
-<body>
-  <div class="wrap">
-    <h1>Velas y Ambientación Interior</h1>
-
-    <div class="reference-strip" role="group" aria-label="Referencias visuales de velas decorativas">
-      <figure>
-        <img
-          src="images/velas-estilos.png"
-          width="703"
-          height="703"
-          alt="Velas decorativas en tarros de cristal con acabados artesanales y flores de cera"
-          loading="eager"
-          decoding="async"
-        />
-        <figcaption>Referencia visual: distintos estilos de velas decorativas</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="images/velas-ambientacion.png"
-          width="703"
-          height="703"
-          alt="Vela encendida sobre bandeja de madera en ambiente interior acogedor"
-          loading="lazy"
-          decoding="async"
-        />
-        <figcaption>Referencia visual: ambientación interior con vela decorativa</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="images/velas-modelos.png"
-          width="703"
-          height="703"
-          alt="Tres modelos de velas en frascos con detalles decorativos"
-          loading="lazy"
-          decoding="async"
-        />
-        <figcaption>Referencia visual: modelos de velas decorativas</figcaption>
-      </figure>
+<body class="home">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="Página inicial">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Legião Elite Empreendedora</span>
+      </a>
+      <a class="topbar-link" href="https://www.wfmarketingsoftware.site/" rel="noopener noreferrer" target="_blank">
+        Conhecer o curso
+      </a>
     </div>
+  </header>
 
-    <p class="lead">
-      Las velas forman parte de diferentes estilos de decoración y ambientación de espacios interiores. En esta página se presenta contenido relacionado con modelos de velas, elementos decorativos y opciones utilizadas en distintos ambientes.
-    </p>
+  <main>
+    <!-- Abertura -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Formação prática em desenvolvimento de aplicativos</p>
+          <h1>
+            Aprenda a criar aplicativos do zero e a publicá-los na
+            <span class="gold">Google Play</span> e na <span class="gold">App Store</span>
+          </h1>
+          <p class="hero-sub">
+            Um curso passo a passo para quem quer sair da ideia e chegar a um aplicativo
+            funcionando no Android e no iOS, usando ferramentas modernas de programação e
+            inteligência artificial.
+          </p>
 
-    <p>
-      El contenido disponible incluye referencias visuales, estilos variados y materiales relacionados con ambientación interior y artículos decorativos.
-    </p>
+          <a class="cta" href="https://www.wfmarketingsoftware.site/" rel="noopener noreferrer" target="_blank">
+            QUERO CONHECER O CURSO AGORA
+          </a>
+          <p class="cta-note">Você será direcionado para a página oficial do curso.</p>
 
-    <p>
-      Colección online con acceso disponible.
-    </p>
+          <ul class="hero-tags" aria-label="Destaques do curso">
+            <li>Android e iOS</li>
+            <li>Jogos e SaaS</li>
+            <li>Inteligência artificial</li>
+            <li>Marketing digital</li>
+          </ul>
+        </div>
 
-    <ul class="content-list">
-      <li><span>🕯️</span><span>Diferentes estilos</span></li>
-      <li><span>🕯️</span><span>Elementos decorativos</span></li>
-      <li><span>🕯️</span><span>Modelos variados</span></li>
-      <li><span>🕯️</span><span>Contenido online disponible</span></li>
-    </ul>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="code-line"><span class="c-gold">const</span> app = <span class="c-white">criarApp</span>();</div>
+              <div class="code-line"><span class="c-gold">app</span>.plataformas = [<span class="c-str">'Android'</span>, <span class="c-str">'iOS'</span>];</div>
+              <div class="code-line"><span class="c-muted">// publicar nas lojas</span></div>
+              <div class="code-line"><span class="c-gold">await</span> app.<span class="c-white">publicar</span>();</div>
+              <div class="app-grid">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+              </div>
+              <div class="screen-bar"></div>
+            </div>
+          </div>
+          <div class="glow"></div>
+        </div>
+      </div>
+    </section>
 
-    <a class="cta" href="https://www.resumegenius.fun/#1" rel="noopener noreferrer" target="_blank">
-      Haz clic para comenzar y ver más información
-    </a>
-  </div>
+    <!-- O que você vai aprender -->
+    <section class="section" id="aprender">
+      <div class="container">
+        <p class="section-kicker">Conteúdo da formação</p>
+        <h2 class="section-title">O que você vai aprender</h2>
+        <p class="section-lead">
+          A formação foi pensada para ensinar, na prática, todas as etapas de um projeto de
+          aplicativo: da primeira linha de código à divulgação.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>Criar aplicativos do zero</h3>
+            <p>Configure o ambiente de desenvolvimento e construa seu primeiro aplicativo, entendendo cada etapa do processo.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Android e iOS</h3>
+            <p>Desenvolva aplicativos que funcionam nas duas principais plataformas móveis a partir de um mesmo projeto.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>Publicação nas lojas</h3>
+            <p>Conheça o caminho para publicar seus aplicativos na Google Play e na Apple App Store.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">04</div>
+            <h3>Jogos e sistemas SaaS</h3>
+            <p>Aplique o que aprendeu na criação de jogos e de sistemas SaaS, ampliando os tipos de projeto que você consegue construir.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">05</div>
+            <h3>Inteligência artificial e programação</h3>
+            <p>Use ferramentas modernas de inteligência artificial como apoio para escrever, revisar e evoluir o código dos seus projetos.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">06</div>
+            <h3>Marketing digital</h3>
+            <p>Aprenda estratégias de divulgação, como anúncios e parcerias com criadores de conteúdo, para apresentar seus projetos ao público.</p>
+          </article>
+        </div>
+
+        <div class="center">
+          <a class="cta cta-inline" href="https://www.wfmarketingsoftware.site/" rel="noopener noreferrer" target="_blank">
+            QUERO CONHECER O CURSO AGORA
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trilha -->
+    <section class="section section-alt" id="trilha">
+      <div class="container">
+        <p class="section-kicker">Passo a passo</p>
+        <h2 class="section-title">A trilha do curso</h2>
+        <p class="section-lead">
+          Os conteúdos seguem uma sequência lógica, para que você avance com segurança de uma
+          etapa para a próxima.
+        </p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <h3>Ambiente de desenvolvimento e primeiro aplicativo</h3>
+              <p>Instalação das ferramentas e criação do seu primeiro projeto.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <h3>Desenvolvimento para iOS e Android</h3>
+              <p>Telas, navegação e recursos de aplicativos para as duas plataformas.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <h3>Assinaturas dentro do aplicativo</h3>
+              <p>Como funcionam os modelos de assinatura e como implementá-los no seu projeto.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <div>
+              <h3>Publicação na Google Play</h3>
+              <p>Preparação do aplicativo e etapas de envio para a loja do Android.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">5</span>
+            <div>
+              <h3>Publicação na Apple App Store</h3>
+              <p>Requisitos e etapas de envio para a loja da Apple.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">6</span>
+            <div>
+              <h3>Divulgação com criadores de conteúdo</h3>
+              <p>Estratégias de divulgação com produtores de vídeos curtos e influenciadores.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">7</span>
+            <div>
+              <h3>Anúncios para aplicativos</h3>
+              <p>Noções de campanhas pagas para apresentar seu aplicativo a novos usuários.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Ferramentas -->
+    <section class="section" id="ferramentas">
+      <div class="container">
+        <p class="section-kicker">Tecnologias</p>
+        <h2 class="section-title">Ferramentas modernas, usadas no mercado</h2>
+        <p class="section-lead">
+          Você conhece e utiliza na prática ferramentas atuais de programação, inteligência
+          artificial e divulgação.
+        </p>
+        <ul class="chips" aria-label="Ferramentas abordadas">
+          <li>Claude Code</li>
+          <li>React Native</li>
+          <li>Expo</li>
+          <li>JavaScript</li>
+          <li>VS Code</li>
+          <li>Android Studio</li>
+          <li>Xcode</li>
+          <li>RevenueCat</li>
+          <li>Google Ads</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Para quem é -->
+    <section class="section section-alt" id="para-quem">
+      <div class="container two-col">
+        <div>
+          <p class="section-kicker">Perfil</p>
+          <h2 class="section-title">Para quem é este curso</h2>
+        </div>
+        <ul class="checklist">
+          <li>Para quem quer aprender a criar o próprio aplicativo, mesmo começando do zero.</li>
+          <li>Para quem tem uma ideia de aplicativo, jogo ou sistema SaaS e quer tirá-la do papel.</li>
+          <li>Para quem já programa e quer aprender a publicar na Google Play e na App Store.</li>
+          <li>Para quem quer usar inteligência artificial como aliada no desenvolvimento.</li>
+          <li>Para quem quer entender como divulgar os próprios projetos na internet.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section class="final">
+      <div class="container final-box">
+        <h2>Pronto para criar seu primeiro aplicativo?</h2>
+        <p>
+          Conheça todos os detalhes da formação, o conteúdo completo e as condições de acesso na
+          página oficial do curso.
+        </p>
+        <a class="cta" href="https://www.wfmarketingsoftware.site/" rel="noopener noreferrer" target="_blank">
+          QUERO CONHECER O CURSO AGORA
+        </a>
+        <p class="disclaimer">
+          Este é um curso de caráter educacional. O aprendizado e os resultados dependem da
+          dedicação de cada aluno, e não há promessa ou garantia de ganhos financeiros.
+        </p>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <nav aria-label="Legal e información">
-      <a href="privacidad.html">Privacidad</a>
-      <a href="terminos.html">Términos</a>
-      <a href="sobre-nosotros.html">Sobre nosotros</a>
-      <a href="contacto.html">Contacto</a>
+    <nav aria-label="Informações legais">
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+      <a href="sobre-nos.html">Sobre nós</a>
+      <a href="contato.html">Contato</a>
     </nav>
   </footer>
 </body>
