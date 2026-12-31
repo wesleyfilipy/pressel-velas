@@ -28,8 +28,6 @@
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.5;
     }
-    .progress { height: 4px; background: var(--line); }
-    .progress span { display: block; width: 10%; height: 100%; background: linear-gradient(90deg, var(--gold-light), var(--gold)); }
     main { flex: 1; display: grid; place-items: center; padding: 1.5rem 1rem; }
     .card {
       width: 100%;
@@ -55,42 +53,7 @@
       line-height: 1.2;
     }
     h1 em { font-style: normal; color: var(--gold); }
-    .sub { margin: 0 0 1.25rem; color: var(--muted); font-size: 0.95rem; }
-    .intro { margin: 0 0 0.5rem; color: var(--text); font-size: 0.95rem; }
-    .topics { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--muted); font-size: 0.92rem; }
-    .topics li { margin-bottom: 0.2rem; }
-    .question {
-      margin: 0 0 0.4rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--line);
-      font-size: 1.05rem;
-    }
-    .opts { display: grid; gap: 0.6rem; margin-bottom: 1.25rem; }
-    .opt {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      width: 100%;
-      padding: 0.85rem 1rem;
-      border: 1px solid var(--line);
-      border-radius: 0.8rem;
-      background: #0c0f15;
-      color: var(--text);
-      font: inherit;
-      font-size: 0.95rem;
-      text-align: left;
-      cursor: pointer;
-      transition: border-color 0.15s, background 0.15s;
-    }
-    .opt:hover, .opt.on { border-color: var(--gold); background: rgb(212 175 55 / 0.08); }
-    .dot {
-      width: 1.1rem;
-      height: 1.1rem;
-      flex-shrink: 0;
-      border: 2px solid #52525b;
-      border-radius: 50%;
-    }
-    .opt.on .dot { border-color: var(--gold); background: radial-gradient(circle, var(--gold) 45%, transparent 50%); }
+    .intro { margin: 0 0 1.5rem; color: var(--muted); font-size: 0.98rem; }
     .cta {
       display: block;
       padding: 1rem;
@@ -105,7 +68,7 @@
       box-shadow: 0 10px 28px rgb(34 197 94 / 0.35);
     }
     .cta:hover { filter: brightness(1.08); }
-    .cta:focus-visible, .opt:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+    .cta:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
     .micro { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.78rem; text-align: center; }
     footer { padding: 1rem; color: #71717a; font-size: 0.75rem; text-align: center; }
     footer a { color: #a1a1aa; text-decoration: none; margin: 0 0.4rem; }
@@ -113,32 +76,14 @@
   </style>
 </head>
 <body>
-  <div class="progress" aria-hidden="true"><span></span></div>
-
   <main>
     <section class="card">
       <p class="eyebrow">Treinamento online pago</p>
       <h1>Conheça a <em>Legião Elite Empreendedora</em></h1>
-      <p class="intro">Neste treinamento online, você aprende sobre:</p>
-      <ul class="topics">
-        <li>Desenvolvimento de aplicativos Android e iOS.</li>
-        <li>Criação e publicação de jogos.</li>
-        <li>Desenvolvimento de SaaS.</li>
-        <li>Marketing digital e tráfego pago.</li>
-      </ul>
+      <p class="intro">Treinamento online com aulas práticas de desenvolvimento de aplicativos Android e iOS, criação de jogos, SaaS e marketing digital. Na página oficial você confere o conteúdo completo, o valor e as condições de acesso.</p>
 
-      <h2 class="question">Qual destes temas mais interessa a você?</h2>
-      <p class="sub">Responda para conhecer melhor o treinamento e seu conteúdo.</p>
-
-      <div class="opts" role="group" aria-label="Opções de resposta">
-        <button class="opt" type="button"><span class="dot"></span>Aplicativos para Android e iOS</button>
-        <button class="opt" type="button"><span class="dot"></span>Criação de jogos</button>
-        <button class="opt" type="button"><span class="dot"></span>Desenvolvimento de SaaS</button>
-        <button class="opt" type="button"><span class="dot"></span>Marketing digital e tráfego pago</button>
-      </div>
-
-      <a class="cta" id="continuar" href="https://www.wfmarketingsoftware.site/">Conhecer o treinamento →</a>
-      <p class="micro">Você será direcionado à página oficial, onde poderá consultar o conteúdo completo, o investimento e as condições de acesso. Conteúdo educacional, sem promessa de ganhos.</p>
+      <a class="cta" id="continuar" href="https://www.wfmarketingsoftware.site/">Quero ler mais</a>
+      <p class="micro">Conteúdo educacional, sem promessa de ganhos.</p>
     </section>
   </main>
 
@@ -154,14 +99,6 @@
       // Mantém os parâmetros de campanha (utm, fbclid, ttclid...) ao seguir para o site
       var cta = document.getElementById("continuar");
       if (location.search) cta.href = cta.href + location.search;
-
-      var opts = document.querySelectorAll(".opt");
-      opts.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          opts.forEach(function (b) { b.classList.toggle("on", b === btn); });
-          setTimeout(function () { location.href = cta.href; }, 350);
-        });
-      });
     })();
   </script>
 </body>
